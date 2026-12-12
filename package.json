@@ -1,0 +1,12 @@
+{
+  "name": "vj-neil-free-profile-research",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free public-source VJ profile research for VJ NEIL Movies",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
